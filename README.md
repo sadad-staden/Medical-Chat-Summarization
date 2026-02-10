@@ -57,7 +57,7 @@ To run this project locally, follow these steps:
 ### **Installation**
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/your-username/medical-chat-summarizer.git](https://github.com/your-username/medical-chat-summarizer.git)
+    git clone [https://github.com/sadad-staden/medical-chat-summarizer.git](https://github.com/sadad-staden/medical-chat-summarizer.git)
     cd medical-chat-summarizer
     ```
 
