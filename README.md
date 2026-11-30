@@ -13,7 +13,7 @@
 
 This solution utilizes **Transfer Learning** by fine-tuning Google's **T5-Small (Text-to-Text Transfer Transformer)** model. The model was trained to understand medical nuances, symptom descriptions, and diagnosis formulations, converting raw dialogue into abstractive summaries.
 
-**[🚀 Live Deployment Link](https://huggingface.co/spaces/staden17/medical-summarizer)**
+
 
 ---
 
